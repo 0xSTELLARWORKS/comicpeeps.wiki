@@ -2,10 +2,10 @@
 
 ### Contents:
 
-- [Library Management](https://github.com/kitric/comicpeeps/blob/main/DOCUMENTATION.md#library-management)
-- [Comic Reading](https://github.com/kitric/comicpeeps/blob/main/DOCUMENTATION.md#comic-reading)
-- [Settings](https://github.com/kitric/comicpeeps/blob/main/DOCUMENTATION.md#settings)
-- [Issue Tracking](https://github.com/kitric/comicpeeps/blob/main/DOCUMENTATION.md#issue-tracking)
+- [Library Management](https://github.com/kitric/comicpeeps/wiki/Documentation#library-management)
+- [Comic Reading](https://github.com/kitric/comicpeeps/wiki/Documentation#comic-reading)
+- [Settings](https://github.com/kitric/comicpeeps/wiki/Documentation#settings)
+- [Issue Tracking](https://github.com/kitric/comicpeeps/wiki/Documentation#issue-tracking)
 
 ---
 
