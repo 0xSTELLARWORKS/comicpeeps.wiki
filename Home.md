@@ -1,7 +1,7 @@
 # ComicPeeps
 
 Welcome to the ComicPeeps wiki page! Here you'll find:
-- [Documentation]()
+- [Documentation](https://github.com/kitric/comicpeeps/wiki/Documentation)
 - [Changelog]()
 
 To learn more about ComicPeeps or download the latest version, visit the [website]()
